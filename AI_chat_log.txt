@@ -1,0 +1,3 @@
+AI Chat Log
+ChatGPT was used to assist with understanding the Scikit Learn regression models and helping write Python code for the assignment.
+The student reviewed the code and executed it in Jupyter Notebook.
